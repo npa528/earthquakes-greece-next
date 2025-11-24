@@ -1,0 +1,1 @@
+Static assets (favicons, logos etc.) can go here.
